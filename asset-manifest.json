@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/photosynthesis-flashcards/static/css/main.e6c13ad2.css",
+    "main.js": "/photosynthesis-flashcards/static/js/main.7b4240bd.js",
+    "static/js/453.a48fd682.chunk.js": "/photosynthesis-flashcards/static/js/453.a48fd682.chunk.js",
+    "index.html": "/photosynthesis-flashcards/index.html",
+    "main.e6c13ad2.css.map": "/photosynthesis-flashcards/static/css/main.e6c13ad2.css.map",
+    "main.7b4240bd.js.map": "/photosynthesis-flashcards/static/js/main.7b4240bd.js.map",
+    "453.a48fd682.chunk.js.map": "/photosynthesis-flashcards/static/js/453.a48fd682.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.7b4240bd.js"
+  ]
+}
